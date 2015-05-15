@@ -1,1 +1,1 @@
-sharing - the fastest way to wealth and joy
+sharing - the fastest way to wealth
