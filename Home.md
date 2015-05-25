@@ -5,9 +5,11 @@ Git setup commands...
     git config --global user.email "hflautert@gmail.com"
     git config --list
 
-Setup remote repo
+**Setup remote repo**
+
     git clone https://github.com/hflautert/lotus7.git
 
-Commit
+**Commit**
+
     git commit -m "Mensagens e nome da base" -a
     git push origin master
