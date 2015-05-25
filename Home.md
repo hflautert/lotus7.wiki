@@ -1,4 +1,4 @@
-Git setup commands...
+**Git setup commands...**
 
     yum install -y git 
     git config --global user.name "Henrique Fell Lautert"
