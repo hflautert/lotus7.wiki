@@ -1,1 +1,1 @@
-sharing - the fastest way to wealth
+Sharing - The fastest way to wealth
